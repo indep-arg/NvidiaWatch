@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Bugs by driver: known issues above the line, bugs fixed in that driver below it">
 <rect x="0" y="0" width="1200" height="400" rx="14" fill="#18191c" stroke="#3a3d42"/>
 <text x="44" y="34" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-weight="600" font-size="20" fill="#ecebe7">Bugs by driver</text>
-<text x="44" y="56" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">94 driver versions &#183; 526.47 &#8594; 621.24 &#183; <tspan fill="#8fb4ff">576.40 had the most known issues (19)</tspan></text>
+<text x="44" y="56" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">95 driver versions &#183; 526.47 &#8594; 621.40 &#183; <tspan fill="#8fb4ff">576.40 had the most known issues (19)</tspan></text>
 <text x="1176" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">Known issues: <tspan fill="#e69f00">&#9679;</tspan> Fixed later &#160;<tspan fill="#e8703a">&#9679;</tspan> Still open</text>
 <text x="1176" y="56" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">Below the line: <tspan fill="#2fb58f">&#9679;</tspan> Fixed in this driver</text>
 <line x1="44" y1="76.0" x2="1176" y2="76.0" stroke="#2a2c30" stroke-width="1"/>
@@ -9,436 +9,439 @@
 <line x1="44" y1="338.0" x2="1176" y2="338.0" stroke="#2a2c30" stroke-width="1"/>
 <text x="44" y="333.0" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#a2a3a7">40 fixed</text>
 <g><title>526.47: 16 known issues (13 fixed later, 3 still open), 6 bugs fixed in this driver</title>
-<rect x="44.00" y="106.6" width="9.07" height="55.8" fill="#e69f00"/>
-<rect x="44.00" y="93.5" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="44.00" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="44.00" y="106.6" width="8.95" height="55.8" fill="#e69f00"/>
+<rect x="44.00" y="93.5" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="44.00" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>526.86: 9 known issues (7 fixed later, 2 still open), 8 bugs fixed in this driver</title>
-<rect x="56.07" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="56.07" y="124.0" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="56.07" y="164.3" width="9.07" height="33.9" fill="#2fb58f"/>
+<rect x="55.95" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="55.95" y="124.0" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="55.95" y="164.3" width="8.95" height="33.9" fill="#2fb58f"/>
 </g>
 <g><title>526.98: 9 known issues (7 fixed later, 2 still open), 6 bugs fixed in this driver</title>
-<rect x="68.15" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="68.15" y="124.0" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="68.15" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="67.89" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="67.89" y="124.0" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="67.89" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>527.37: 12 known issues (7 fixed later, 5 still open), 5 bugs fixed in this driver</title>
-<rect x="80.22" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="80.22" y="110.9" width="9.07" height="19.8" fill="#e8703a"/>
-<rect x="80.22" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="79.84" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="79.84" y="110.9" width="8.95" height="19.8" fill="#e8703a"/>
+<rect x="79.84" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>527.56: 7 known issues (3 fixed later, 4 still open), 5 bugs fixed in this driver</title>
-<rect x="92.30" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="92.30" y="132.8" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="92.30" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="91.79" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="91.79" y="132.8" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="91.79" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>528.02: 8 known issues (5 fixed later, 3 still open), 6 bugs fixed in this driver</title>
-<rect x="104.37" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="104.37" y="128.4" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="104.37" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="103.74" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="103.74" y="128.4" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="103.74" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>528.24: 9 known issues (6 fixed later, 3 still open), 5 bugs fixed in this driver</title>
-<rect x="116.45" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="116.45" y="124.0" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="116.45" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="115.68" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="115.68" y="124.0" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="115.68" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>528.49: 8 known issues (5 fixed later, 3 still open), 3 bugs fixed in this driver</title>
-<rect x="128.52" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="128.52" y="128.4" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="128.52" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="127.63" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="127.63" y="128.4" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="127.63" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>531.18: 13 known issues (10 fixed later, 3 still open), 4 bugs fixed in this driver</title>
-<rect x="140.60" y="119.7" width="9.07" height="42.7" fill="#e69f00"/>
-<rect x="140.60" y="106.6" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="140.60" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="139.58" y="119.7" width="8.95" height="42.7" fill="#e69f00"/>
+<rect x="139.58" y="106.6" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="139.58" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>531.29: 9 known issues (6 fixed later, 3 still open), 3 bugs fixed in this driver</title>
-<rect x="152.67" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="152.67" y="124.0" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="152.67" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="151.53" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="151.53" y="124.0" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="151.53" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>531.41: 15 known issues (8 fixed later, 7 still open), 7 bugs fixed in this driver</title>
-<rect x="164.74" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="164.74" y="97.8" width="9.07" height="28.6" fill="#e8703a"/>
-<rect x="164.74" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="163.47" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="163.47" y="97.8" width="8.95" height="28.6" fill="#e8703a"/>
+<rect x="163.47" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>531.61: 11 known issues (5 fixed later, 6 still open), 4 bugs fixed in this driver</title>
-<rect x="176.82" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="176.82" y="115.3" width="9.07" height="24.2" fill="#e8703a"/>
-<rect x="176.82" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="175.42" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="175.42" y="115.3" width="8.95" height="24.2" fill="#e8703a"/>
+<rect x="175.42" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>531.68: 16 known issues (10 fixed later, 6 still open), 3 bugs fixed in this driver</title>
-<rect x="188.89" y="119.7" width="9.07" height="42.7" fill="#e69f00"/>
-<rect x="188.89" y="93.5" width="9.07" height="24.2" fill="#e8703a"/>
-<rect x="188.89" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="187.37" y="119.7" width="8.95" height="42.7" fill="#e69f00"/>
+<rect x="187.37" y="93.5" width="8.95" height="24.2" fill="#e8703a"/>
+<rect x="187.37" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>531.79: 15 known issues (9 fixed later, 6 still open), 2 bugs fixed in this driver</title>
-<rect x="200.97" y="124.0" width="9.07" height="38.3" fill="#e69f00"/>
-<rect x="200.97" y="97.8" width="9.07" height="24.2" fill="#e8703a"/>
-<rect x="200.97" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="199.32" y="124.0" width="8.95" height="38.3" fill="#e69f00"/>
+<rect x="199.32" y="97.8" width="8.95" height="24.2" fill="#e8703a"/>
+<rect x="199.32" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>532.03: 5 known issues (3 fixed later, 2 still open), 2 bugs fixed in this driver</title>
-<rect x="213.04" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="213.04" y="141.5" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="213.04" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="211.26" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="211.26" y="141.5" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="211.26" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>535.98: 16 known issues (10 fixed later, 6 still open), 6 bugs fixed in this driver</title>
-<rect x="225.12" y="119.7" width="9.07" height="42.7" fill="#e69f00"/>
-<rect x="225.12" y="93.5" width="9.07" height="24.2" fill="#e8703a"/>
-<rect x="225.12" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="223.21" y="119.7" width="8.95" height="42.7" fill="#e69f00"/>
+<rect x="223.21" y="93.5" width="8.95" height="24.2" fill="#e8703a"/>
+<rect x="223.21" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>536.23: 8 known issues (5 fixed later, 3 still open), 7 bugs fixed in this driver</title>
-<rect x="237.19" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="237.19" y="128.4" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="237.19" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="235.16" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="235.16" y="128.4" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="235.16" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>536.40: 8 known issues (5 fixed later, 3 still open), 4 bugs fixed in this driver</title>
-<rect x="249.27" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="249.27" y="128.4" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="249.27" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="247.11" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="247.11" y="128.4" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="247.11" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>536.67: 12 known issues (9 fixed later, 3 still open), 3 bugs fixed in this driver</title>
-<rect x="261.34" y="124.0" width="9.07" height="38.3" fill="#e69f00"/>
-<rect x="261.34" y="110.9" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="261.34" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="259.05" y="124.0" width="8.95" height="38.3" fill="#e69f00"/>
+<rect x="259.05" y="110.9" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="259.05" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>536.99: 8 known issues (6 fixed later, 2 still open), 5 bugs fixed in this driver</title>
-<rect x="273.41" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="273.41" y="128.4" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="273.41" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="271.00" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="271.00" y="128.4" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="271.00" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>537.13: 11 known issues (8 fixed later, 3 still open), 1 bugs fixed in this driver</title>
-<rect x="285.49" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="285.49" y="115.3" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="285.49" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="282.95" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="282.95" y="115.3" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="282.95" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>537.34: 10 known issues (7 fixed later, 3 still open), 2 bugs fixed in this driver</title>
-<rect x="297.56" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="297.56" y="119.7" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="297.56" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="294.89" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="294.89" y="119.7" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="294.89" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>537.42: 11 known issues (8 fixed later, 3 still open), 2 bugs fixed in this driver</title>
-<rect x="309.64" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="309.64" y="115.3" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="309.64" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="306.84" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="306.84" y="115.3" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="306.84" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>537.58: 9 known issues (6 fixed later, 3 still open), 3 bugs fixed in this driver</title>
-<rect x="321.71" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="321.71" y="124.0" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="321.71" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="318.79" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="318.79" y="124.0" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="318.79" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>545.84: 12 known issues (9 fixed later, 3 still open), 2 bugs fixed in this driver</title>
-<rect x="333.79" y="124.0" width="9.07" height="38.3" fill="#e69f00"/>
-<rect x="333.79" y="110.9" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="333.79" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="330.74" y="124.0" width="8.95" height="38.3" fill="#e69f00"/>
+<rect x="330.74" y="110.9" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="330.74" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>545.92: 12 known issues (10 fixed later, 2 still open), 1 bugs fixed in this driver</title>
-<rect x="345.86" y="119.7" width="9.07" height="42.7" fill="#e69f00"/>
-<rect x="345.86" y="110.9" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="345.86" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="342.68" y="119.7" width="8.95" height="42.7" fill="#e69f00"/>
+<rect x="342.68" y="110.9" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="342.68" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>546.01: 16 known issues (12 fixed later, 4 still open), 5 bugs fixed in this driver</title>
-<rect x="357.94" y="110.9" width="9.07" height="51.4" fill="#e69f00"/>
-<rect x="357.94" y="93.5" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="357.94" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="354.63" y="110.9" width="8.95" height="51.4" fill="#e69f00"/>
+<rect x="354.63" y="93.5" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="354.63" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>546.17: 10 known issues (8 fixed later, 2 still open), 10 bugs fixed in this driver</title>
-<rect x="370.01" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="370.01" y="119.7" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="370.01" y="164.3" width="9.07" height="42.7" fill="#2fb58f"/>
+<rect x="366.58" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="366.58" y="119.7" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="366.58" y="164.3" width="8.95" height="42.7" fill="#2fb58f"/>
 </g>
 <g><title>546.29: 9 known issues (7 fixed later, 2 still open), 1 bugs fixed in this driver</title>
-<rect x="382.09" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="382.09" y="124.0" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="382.09" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="378.53" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="378.53" y="124.0" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="378.53" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>546.33: 8 known issues (6 fixed later, 2 still open), 5 bugs fixed in this driver</title>
-<rect x="394.16" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="394.16" y="128.4" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="394.16" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="390.47" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="390.47" y="128.4" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="390.47" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>546.65: 6 known issues (4 fixed later, 2 still open), 2 bugs fixed in this driver</title>
-<rect x="406.23" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="406.23" y="137.1" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="406.23" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="402.42" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="402.42" y="137.1" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="402.42" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>551.23: 9 known issues (5 fixed later, 4 still open), 3 bugs fixed in this driver</title>
-<rect x="418.31" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="418.31" y="124.0" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="418.31" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="414.37" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="414.37" y="124.0" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="414.37" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>551.31: 3 known issues (2 fixed later, 1 still open), 3 bugs fixed in this driver</title>
-<rect x="430.38" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="430.38" y="150.2" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="430.38" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="426.32" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="426.32" y="150.2" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="426.32" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>551.52: 4 known issues (3 fixed later, 1 still open), 5 bugs fixed in this driver</title>
-<rect x="442.46" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="442.46" y="145.9" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="442.46" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="438.26" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="438.26" y="145.9" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="438.26" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>551.61: 4 known issues (3 fixed later, 1 still open), 6 bugs fixed in this driver</title>
-<rect x="454.53" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="454.53" y="145.9" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="454.53" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="450.21" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="450.21" y="145.9" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="450.21" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>551.76: 4 known issues (3 fixed later, 1 still open), 3 bugs fixed in this driver</title>
-<rect x="466.61" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="466.61" y="145.9" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="466.61" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="462.16" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="462.16" y="145.9" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="462.16" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>551.86: 4 known issues (3 fixed later, 1 still open), 7 bugs fixed in this driver</title>
-<rect x="478.68" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="478.68" y="145.9" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="478.68" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="474.11" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="474.11" y="145.9" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="474.11" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>552.12: 7 known issues (5 fixed later, 2 still open), 1 bugs fixed in this driver</title>
-<rect x="490.76" y="141.5" width="9.07" height="20.8" fill="#e69f00"/>
-<rect x="490.76" y="132.8" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="490.76" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="486.05" y="141.5" width="8.95" height="20.8" fill="#e69f00"/>
+<rect x="486.05" y="132.8" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="486.05" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>552.22: 5 known issues (3 fixed later, 2 still open), 7 bugs fixed in this driver</title>
-<rect x="502.83" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="502.83" y="141.5" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="502.83" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="498.00" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="498.00" y="141.5" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="498.00" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>552.44: 3 known issues (3 fixed later, 0 still open), 1 bugs fixed in this driver</title>
-<rect x="514.90" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="514.90" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="509.95" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="509.95" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>555.85: 8 known issues (6 fixed later, 2 still open), 3 bugs fixed in this driver</title>
-<rect x="526.98" y="137.1" width="9.07" height="25.2" fill="#e69f00"/>
-<rect x="526.98" y="128.4" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="526.98" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="521.89" y="137.1" width="8.95" height="25.2" fill="#e69f00"/>
+<rect x="521.89" y="128.4" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="521.89" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>555.99: 7 known issues (4 fixed later, 3 still open), 6 bugs fixed in this driver</title>
-<rect x="539.05" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="539.05" y="132.8" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="539.05" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="533.84" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="533.84" y="132.8" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="533.84" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>556.12: 4 known issues (4 fixed later, 0 still open), 4 bugs fixed in this driver</title>
-<rect x="551.13" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="551.13" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="545.79" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="545.79" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>560.70: 6 known issues (4 fixed later, 2 still open), 4 bugs fixed in this driver</title>
-<rect x="563.20" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="563.20" y="137.1" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="563.20" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="557.74" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="557.74" y="137.1" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="557.74" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>560.81: 3 known issues (2 fixed later, 1 still open), 4 bugs fixed in this driver</title>
-<rect x="575.28" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="575.28" y="150.2" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="575.28" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="569.68" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="569.68" y="150.2" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="569.68" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>560.94: 2 known issues (2 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="587.35" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="587.35" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="581.63" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="581.63" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>561.09: 1 known issues (1 fixed later, 0 still open), 3 bugs fixed in this driver</title>
-<rect x="599.43" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="599.43" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="593.58" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="593.58" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>565.90: 8 known issues (4 fixed later, 4 still open), 5 bugs fixed in this driver</title>
-<rect x="611.50" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="611.50" y="128.4" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="611.50" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="605.53" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="605.53" y="128.4" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="605.53" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>566.03: 8 known issues (4 fixed later, 4 still open), 1 bugs fixed in this driver</title>
-<rect x="623.57" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="623.57" y="128.4" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="623.57" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="617.47" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="617.47" y="128.4" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="617.47" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>566.14: 4 known issues (2 fixed later, 2 still open), 5 bugs fixed in this driver</title>
-<rect x="635.65" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="635.65" y="145.9" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="635.65" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="629.42" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="629.42" y="145.9" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="629.42" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>566.36: 4 known issues (3 fixed later, 1 still open), 1 bugs fixed in this driver</title>
-<rect x="647.72" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="647.72" y="145.9" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="647.72" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="641.37" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="641.37" y="145.9" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="641.37" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>572.16: 15 known issues (9 fixed later, 6 still open), 6 bugs fixed in this driver</title>
-<rect x="659.80" y="124.0" width="9.07" height="38.3" fill="#e69f00"/>
-<rect x="659.80" y="97.8" width="9.07" height="24.2" fill="#e8703a"/>
-<rect x="659.80" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="653.32" y="124.0" width="8.95" height="38.3" fill="#e69f00"/>
+<rect x="653.32" y="97.8" width="8.95" height="24.2" fill="#e8703a"/>
+<rect x="653.32" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>572.42: 8 known issues (8 fixed later, 0 still open), 5 bugs fixed in this driver</title>
-<rect x="671.87" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="671.87" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="665.26" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="665.26" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>572.47: 8 known issues (8 fixed later, 0 still open), 1 bugs fixed in this driver</title>
-<rect x="683.95" y="128.4" width="9.07" height="33.9" fill="#e69f00"/>
-<rect x="683.95" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="677.21" y="128.4" width="8.95" height="33.9" fill="#e69f00"/>
+<rect x="677.21" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>572.60: 3 known issues (3 fixed later, 0 still open), 6 bugs fixed in this driver</title>
-<rect x="696.02" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="696.02" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="689.16" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="689.16" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>572.70: 11 known issues (11 fixed later, 0 still open), 1 bugs fixed in this driver</title>
-<rect x="708.10" y="115.3" width="9.07" height="47.0" fill="#e69f00"/>
-<rect x="708.10" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="701.11" y="115.3" width="8.95" height="47.0" fill="#e69f00"/>
+<rect x="701.11" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>572.83: 15 known issues (14 fixed later, 1 still open), 6 bugs fixed in this driver</title>
-<rect x="720.17" y="102.2" width="9.07" height="60.1" fill="#e69f00"/>
-<rect x="720.17" y="97.8" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="720.17" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="713.05" y="102.2" width="8.95" height="60.1" fill="#e69f00"/>
+<rect x="713.05" y="97.8" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="713.05" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>576.02: 16 known issues (13 fixed later, 3 still open), 38 bugs fixed in this driver</title>
-<rect x="732.24" y="106.6" width="9.07" height="55.8" fill="#e69f00"/>
-<rect x="732.24" y="93.5" width="9.07" height="11.1" fill="#e8703a"/>
-<rect x="732.24" y="164.3" width="9.07" height="164.9" fill="#2fb58f"/>
+<rect x="725.00" y="106.6" width="8.95" height="55.8" fill="#e69f00"/>
+<rect x="725.00" y="93.5" width="8.95" height="11.1" fill="#e8703a"/>
+<rect x="725.00" y="164.3" width="8.95" height="164.9" fill="#2fb58f"/>
 </g>
 <g><title>576.28: 11 known issues (10 fixed later, 1 still open), 17 bugs fixed in this driver</title>
-<rect x="744.32" y="119.7" width="9.07" height="42.7" fill="#e69f00"/>
-<rect x="744.32" y="115.3" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="744.32" y="164.3" width="9.07" height="73.2" fill="#2fb58f"/>
+<rect x="736.95" y="119.7" width="8.95" height="42.7" fill="#e69f00"/>
+<rect x="736.95" y="115.3" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="736.95" y="164.3" width="8.95" height="73.2" fill="#2fb58f"/>
 </g>
 <g><title>576.40: 19 known issues (17 fixed later, 2 still open), 5 bugs fixed in this driver</title>
-<rect x="756.39" y="89.1" width="9.07" height="73.2" fill="#e69f00"/>
-<rect x="756.39" y="80.4" width="9.07" height="6.7" fill="#e8703a"/>
-<rect x="756.39" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="748.89" y="89.1" width="8.95" height="73.2" fill="#e69f00"/>
+<rect x="748.89" y="80.4" width="8.95" height="6.7" fill="#e8703a"/>
+<rect x="748.89" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>576.52: 15 known issues (11 fixed later, 4 still open), 7 bugs fixed in this driver</title>
-<rect x="768.47" y="115.3" width="9.07" height="47.0" fill="#e69f00"/>
-<rect x="768.47" y="97.8" width="9.07" height="15.5" fill="#e8703a"/>
-<rect x="768.47" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="760.84" y="115.3" width="8.95" height="47.0" fill="#e69f00"/>
+<rect x="760.84" y="97.8" width="8.95" height="15.5" fill="#e8703a"/>
+<rect x="760.84" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>576.80: 7 known issues (7 fixed later, 0 still open), 21 bugs fixed in this driver</title>
-<rect x="780.54" y="132.8" width="9.07" height="29.6" fill="#e69f00"/>
-<rect x="780.54" y="164.3" width="9.07" height="90.7" fill="#2fb58f"/>
+<rect x="772.79" y="132.8" width="8.95" height="29.6" fill="#e69f00"/>
+<rect x="772.79" y="164.3" width="8.95" height="90.7" fill="#2fb58f"/>
 </g>
 <g><title>576.88: 4 known issues (4 fixed later, 0 still open), 4 bugs fixed in this driver</title>
-<rect x="792.62" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="792.62" y="164.3" width="9.07" height="16.5" fill="#2fb58f"/>
+<rect x="784.74" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="784.74" y="164.3" width="8.95" height="16.5" fill="#2fb58f"/>
 </g>
 <g><title>577.00: 4 known issues (4 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="804.69" y="145.9" width="9.07" height="16.5" fill="#e69f00"/>
-<rect x="804.69" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="796.68" y="145.9" width="8.95" height="16.5" fill="#e69f00"/>
+<rect x="796.68" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>580.88: 3 known issues (3 fixed later, 0 still open), 19 bugs fixed in this driver</title>
-<rect x="816.77" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="816.77" y="164.3" width="9.07" height="82.0" fill="#2fb58f"/>
+<rect x="808.63" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="808.63" y="164.3" width="8.95" height="82.0" fill="#2fb58f"/>
 </g>
 <g><title>580.97: 3 known issues (3 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="828.84" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="828.84" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="820.58" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="820.58" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>581.08: 3 known issues (3 fixed later, 0 still open), 8 bugs fixed in this driver</title>
-<rect x="840.91" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="840.91" y="164.3" width="9.07" height="33.9" fill="#2fb58f"/>
+<rect x="832.53" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="832.53" y="164.3" width="8.95" height="33.9" fill="#2fb58f"/>
 </g>
 <g><title>581.15: 3 known issues (3 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="852.99" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="852.99" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="844.47" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="844.47" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>581.29: 3 known issues (3 fixed later, 0 still open), 1 bugs fixed in this driver</title>
-<rect x="865.06" y="150.2" width="9.07" height="12.1" fill="#e69f00"/>
-<rect x="865.06" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="856.42" y="150.2" width="8.95" height="12.1" fill="#e69f00"/>
+<rect x="856.42" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>581.42: 2 known issues (2 fixed later, 0 still open), 8 bugs fixed in this driver</title>
-<rect x="877.14" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="877.14" y="164.3" width="9.07" height="33.9" fill="#2fb58f"/>
+<rect x="868.37" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="868.37" y="164.3" width="8.95" height="33.9" fill="#2fb58f"/>
 </g>
 <g><title>581.57: 2 known issues (2 fixed later, 0 still open), 11 bugs fixed in this driver</title>
-<rect x="889.21" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="889.21" y="164.3" width="9.07" height="47.0" fill="#2fb58f"/>
+<rect x="880.32" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="880.32" y="164.3" width="8.95" height="47.0" fill="#2fb58f"/>
 </g>
 <g><title>581.80: 2 known issues (2 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="901.29" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="901.29" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="892.26" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="892.26" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>591.44: 1 known issues (1 fixed later, 0 still open), 12 bugs fixed in this driver</title>
-<rect x="913.36" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="913.36" y="164.3" width="9.07" height="51.4" fill="#2fb58f"/>
+<rect x="904.21" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="904.21" y="164.3" width="8.95" height="51.4" fill="#2fb58f"/>
 </g>
 <g><title>591.59: 1 known issues (1 fixed later, 0 still open), 5 bugs fixed in this driver</title>
-<rect x="925.44" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="925.44" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="916.16" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="916.16" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>591.74: 1 known issues (1 fixed later, 0 still open), 6 bugs fixed in this driver</title>
-<rect x="937.51" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="937.51" y="164.3" width="9.07" height="25.2" fill="#2fb58f"/>
+<rect x="928.11" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="928.11" y="164.3" width="8.95" height="25.2" fill="#2fb58f"/>
 </g>
 <g><title>591.86: 2 known issues (2 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="949.59" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="949.59" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="940.05" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="940.05" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>595.71: 0 known issues (0 fixed later, 0 still open), 8 bugs fixed in this driver</title>
-<rect x="961.66" y="164.3" width="9.07" height="33.9" fill="#2fb58f"/>
+<rect x="952.00" y="164.3" width="8.95" height="33.9" fill="#2fb58f"/>
 </g>
 <g><title>595.79: 2 known issues (2 fixed later, 0 still open), 5 bugs fixed in this driver</title>
-<rect x="973.73" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="973.73" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="963.95" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="963.95" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>595.97: 2 known issues (2 fixed later, 0 still open), 3 bugs fixed in this driver</title>
-<rect x="985.81" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="985.81" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="975.89" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="975.89" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>596.21: 1 known issues (1 fixed later, 0 still open), 1 bugs fixed in this driver</title>
-<rect x="997.88" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="997.88" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="987.84" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="987.84" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>596.36: 0 known issues (0 fixed later, 0 still open), 5 bugs fixed in this driver</title>
-<rect x="1009.96" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="999.79" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>596.49: 0 known issues (0 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="1022.03" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="1011.74" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
 </g>
 <g><title>610.47: 1 known issues (0 fixed later, 1 still open), 8 bugs fixed in this driver</title>
-<rect x="1034.11" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1034.11" y="164.3" width="9.07" height="33.9" fill="#2fb58f"/>
+<rect x="1023.68" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1023.68" y="164.3" width="8.95" height="33.9" fill="#2fb58f"/>
 </g>
 <g><title>610.62: 1 known issues (0 fixed later, 1 still open), 10 bugs fixed in this driver</title>
-<rect x="1046.18" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1046.18" y="164.3" width="9.07" height="42.7" fill="#2fb58f"/>
+<rect x="1035.63" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1035.63" y="164.3" width="8.95" height="42.7" fill="#2fb58f"/>
 </g>
 <g><title>610.74: 1 known issues (0 fixed later, 1 still open), 1 bugs fixed in this driver</title>
-<rect x="1058.26" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1058.26" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="1047.58" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1047.58" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>610.88: 1 known issues (0 fixed later, 1 still open), 9 bugs fixed in this driver</title>
-<rect x="1070.33" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1070.33" y="164.3" width="9.07" height="38.3" fill="#2fb58f"/>
+<rect x="1059.53" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1059.53" y="164.3" width="8.95" height="38.3" fill="#2fb58f"/>
 </g>
 <g><title>616.56: 1 known issues (0 fixed later, 1 still open), 7 bugs fixed in this driver</title>
-<rect x="1082.40" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1082.40" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="1071.47" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1071.47" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>616.64: 2 known issues (1 fixed later, 1 still open), 0 bugs fixed in this driver</title>
-<rect x="1094.48" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="1094.48" y="154.6" width="9.07" height="2.4" fill="#e8703a"/>
+<rect x="1083.42" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="1083.42" y="154.6" width="8.95" height="2.4" fill="#e8703a"/>
 </g>
 <g><title>616.92: 3 known issues (2 fixed later, 1 still open), 3 bugs fixed in this driver</title>
-<rect x="1106.55" y="154.6" width="9.07" height="7.7" fill="#e69f00"/>
-<rect x="1106.55" y="150.2" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="1106.55" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="1095.37" y="154.6" width="8.95" height="7.7" fill="#e69f00"/>
+<rect x="1095.37" y="150.2" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="1095.37" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>617.14: 2 known issues (1 fixed later, 1 still open), 3 bugs fixed in this driver</title>
-<rect x="1118.63" y="159.0" width="9.07" height="3.4" fill="#e69f00"/>
-<rect x="1118.63" y="154.6" width="9.07" height="2.4" fill="#e8703a"/>
-<rect x="1118.63" y="164.3" width="9.07" height="12.1" fill="#2fb58f"/>
+<rect x="1107.32" y="159.0" width="8.95" height="3.4" fill="#e69f00"/>
+<rect x="1107.32" y="154.6" width="8.95" height="2.4" fill="#e8703a"/>
+<rect x="1107.32" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <g><title>617.42: 1 known issues (0 fixed later, 1 still open), 1 bugs fixed in this driver</title>
-<rect x="1130.70" y="159.0" width="9.07" height="3.4" fill="#e8703a"/>
-<rect x="1130.70" y="164.3" width="9.07" height="3.4" fill="#2fb58f"/>
+<rect x="1119.26" y="159.0" width="8.95" height="3.4" fill="#e8703a"/>
+<rect x="1119.26" y="164.3" width="8.95" height="3.4" fill="#2fb58f"/>
 </g>
 <g><title>621.01: 0 known issues (0 fixed later, 0 still open), 7 bugs fixed in this driver</title>
-<rect x="1142.78" y="164.3" width="9.07" height="29.6" fill="#2fb58f"/>
+<rect x="1131.21" y="164.3" width="8.95" height="29.6" fill="#2fb58f"/>
 </g>
 <g><title>621.14: 0 known issues (0 fixed later, 0 still open), 5 bugs fixed in this driver</title>
-<rect x="1154.85" y="164.3" width="9.07" height="20.8" fill="#2fb58f"/>
+<rect x="1143.16" y="164.3" width="8.95" height="20.8" fill="#2fb58f"/>
 </g>
 <g><title>621.24: 0 known issues (0 fixed later, 0 still open), 2 bugs fixed in this driver</title>
-<rect x="1166.93" y="164.3" width="9.07" height="7.7" fill="#2fb58f"/>
+<rect x="1155.11" y="164.3" width="8.95" height="7.7" fill="#2fb58f"/>
+</g>
+<g><title>621.40: 0 known issues (0 fixed later, 0 still open), 3 bugs fixed in this driver</title>
+<rect x="1167.05" y="164.3" width="8.95" height="12.1" fill="#2fb58f"/>
 </g>
 <line x1="44" y1="163.3" x2="1176" y2="163.3" stroke="#3a3d42" stroke-width="1"/>
 <text x="44.0" y="356" text-anchor="start" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">526.47</text>
-<text x="278.0" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">536.99</text>
-<text x="495.3" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">552.12</text>
-<text x="724.7" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">572.83</text>
-<text x="942.0" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">591.74</text>
-<text x="1176.0" y="356" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">621.24</text>
+<text x="275.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">536.99</text>
+<text x="502.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">552.22</text>
+<text x="717.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">572.83</text>
+<text x="944.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">591.86</text>
+<text x="1176.0" y="356" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">621.40</text>
 <text x="600.0" y="382" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">Live &amp; interactive: https://indep-arg.github.io/NvidiaWatch/?view=trends</text>
 </svg>
