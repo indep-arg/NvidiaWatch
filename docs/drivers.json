@@ -3673,7 +3673,7 @@
     },
     {
         "version": "621.24",
-        "channels": ["game-ready", "studio"],
+        "channels": ["game-ready"],
         "branch": "R620",
         "build_branch": "r621_20-2",
         "release_date": "2026-11-12",
@@ -3690,6 +3690,32 @@
                 "description": "Windows Photos/Media Player: Incorrect colors with DJI D-Log H.265 video playback",
                 "ids": ["6996250"],
                 "fixed_in": "Fixed (621.24)"
+            }
+        ]
+    },
+    {
+        "version": "621.40",
+        "channels": ["game-ready", "studio"],
+        "branch": "R620",
+        "build_branch": "r621_20-5",
+        "release_date": "2026-11-24",
+        "release_notes": "https://us.download.nvidia.com/Windows/621.40/621.40-geforce-win11-x64-release-notes.pdf",
+        "feedback_thread": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/",
+        "bugs": [
+            {
+                "description": "Excessive writes to file nvlog.nvlgstg may occur in background",
+                "ids": ["7116722"],
+                "fixed_in": "Fixed (621.40)"
+            },
+            {
+                "description": "Chaos Vantage: NVIDIA OptiX Denoiser may fail at high resolutions",
+                "ids": ["6953474"],
+                "fixed_in": "Fixed (621.40)"
+            },
+            {
+                "description": "Windows Photos/Media Player: Incorrect colors with DJI D-Log H.265 video playback",
+                "ids": ["6996250"],
+                "fixed_in": "Fixed (621.40)"
             }
         ]
     }
