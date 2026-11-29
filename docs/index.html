@@ -9,6 +9,9 @@
             try {
                 if (localStorage.getItem('theme') === 'light') {
                     document.documentElement.setAttribute('data-theme', 'light');
+                    document.addEventListener('DOMContentLoaded', function () {
+                        document.querySelector('meta[name="theme-color"]').content = '#fbfaf7';
+                    });
                 }
             } catch (e) { /* storage blocked, keep the dark default */ }
         })();
@@ -16,6 +19,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#121315">
 
     <title>NvidiaWatch | NVIDIA driver known issues</title>
     <meta name="description" content="Track the known issues and fixes of every NVIDIA Game Ready and Studio driver, from the official release notes, and how long each bug stayed open.">
@@ -35,7 +39,7 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
     <!-- ?v= changes with each release so browsers drop the cached copy. -->
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=7">
     <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Start the data and the page code right away instead of one after the other. -->
@@ -48,7 +52,7 @@
 
     <header class="site-header">
         <div class="wrap">
-            <a class="brand" href="./" data-nav>NvidiaWatch</a>
+            <a class="brand" href="./" data-nav translate="no">NvidiaWatch</a>
             <span class="tagline">A searchable log of NVIDIA driver bugs, tracked until they're actually fixed</span>
             <nav class="site-nav" aria-label="Main">
                 <a href="./" data-nav data-section="home">Latest</a>
@@ -62,7 +66,7 @@
     </header>
 
     <main id="main" class="wrap" tabindex="-1">
-        <p class="loading js-only">Loading drivers...</p>
+        <p class="loading js-only">Loading drivers…</p>
         <noscript>
             <h1 class="page-title">NvidiaWatch needs JavaScript</h1>
             <p>The tracker is built in the browser from <a href="drivers.json">drivers.json</a>, the full dataset. You can also read it on <a href="https://github.com/indep-arg/NvidiaWatch">GitHub</a>.</p>
@@ -71,7 +75,7 @@
 
     <footer class="site-footer">
         <div class="wrap">
-            <p>This is a community project. All data comes from NVIDIA's own release notes and driver feedback threads.</p>
+            <p>This is a community project, not affiliated with or endorsed by NVIDIA. All data comes from NVIDIA's own release notes and driver feedback threads.</p>
             <p class="credit">Built with ❤️ by <strong>independent-arg</strong> for the community.</p>
             <p class="footer-links">
                 <a href="https://github.com/indep-arg/NvidiaWatch" target="_blank" rel="noopener noreferrer">
@@ -81,7 +85,7 @@
         </div>
     </footer>
 
-    <script src="lib.js?v=4"></script>
+    <script src="lib.js?v=5"></script>
     <script type="module" src="js/main.js"></script>
 </body>
 </html>

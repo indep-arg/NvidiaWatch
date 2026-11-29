@@ -1,6 +1,6 @@
 // Bar chart: known issues above the baseline, fixes below. One Tab stop for
 // the whole chart; arrow keys move between bars and Enter opens the driver.
-import { esc } from './ui.js';
+import { esc, longDate, driverHref } from './ui.js';
 
 const lib = window.NvidiaWatch;
 const NS = 'http://www.w3.org/2000/svg';
@@ -20,7 +20,7 @@ function niceStep(unit, max) {
 
 export function describe(item, { carried = false, launches } = {}) {
     const plural = (n, word, many = `${word}s`) => `${n} ${n === 1 ? word : many}`;
-    let text = `Driver ${item.version}${item.date ? ` (${item.date})` : ''}: ${plural(item.known, 'known issue')}`
+    let text = `Driver ${item.version}${item.date ? ` (${longDate(item.date)})` : ''}: ${plural(item.known, 'known issue')}`
         + ` (${item.fixedLater} fixed later, ${item.pending} still open) and ${plural(item.fixed, 'fix', 'fixes')}`;
     if (carried) text += `, ${item.carried} carried over from earlier drivers`;
     if (launches && launches.length) text += `. Launch driver for ${launches.join(', ')}`;
@@ -136,7 +136,8 @@ function draw(container, series, options) {
         const x = xOf(item, i);
         const text = describe(item, { carried, launches: launches.get(item.version) });
         // Bars grow in from left to right, the whole chart within half a second.
-        const g = el('g', { class: 'bar', tabindex: '-1', role: 'link', 'aria-label': `${text}. Open driver.`, 'data-version': item.version, style: `--d: ${Math.round((i / series.length) * 350)}ms` }, svg);
+        // Each bar is a real link, so Ctrl+click and middle click open a new tab.
+        const g = el('a', { class: 'bar', href: driverHref(item.version), 'data-nav': '', tabindex: '-1', 'aria-label': `${text}. Open driver.`, 'data-version': item.version, style: `--d: ${Math.round((i / series.length) * 350)}ms` }, svg);
         el('rect', { x: x - 2, y: padTop, width: barW + 4, height: plotH, class: 'hit' }, g);
         // The stacked pieces above the line grow together from the baseline.
         const up = el('g', { class: 'up' }, g);
@@ -158,7 +159,6 @@ function draw(container, series, options) {
         };
         g.addEventListener('mouseenter', show);
         g.addEventListener('focus', show);
-        g.addEventListener('click', () => onSelect && onSelect(item.version));
         return g;
     });
     el('line', { x1: 0, x2: width, y1: baseY, y2: baseY, class: 'baseline' }, svg);
@@ -185,7 +185,17 @@ function draw(container, series, options) {
 
     scroll.appendChild(svg);
     scroll.scrollLeft = scroll.scrollWidth;
-    readout.textContent = `${series.length} drivers. Hover over or tap a bar to see its numbers.`;
+    // When the bars don't fit, the chart opens on the newest ones and says so.
+    const overflows = scroll.scrollWidth > scroll.clientWidth + 1;
+    if (overflows) {
+        const edge = () => scroll.classList.toggle('at-start', scroll.scrollLeft < 4);
+        scroll.classList.add('overflows');
+        scroll.addEventListener('scroll', edge, { passive: true });
+        edge();
+    }
+    // On touch screens there's no hover, so a tap just opens the driver.
+    const how = window.matchMedia('(hover: none)').matches ? 'Tap a bar to open that driver.' : 'Hover over a bar to see its numbers, or click it to open that driver.';
+    readout.textContent = `${series.length} drivers${overflows ? ', newest on the right. Scroll left for older ones' : ''}. ${how}`;
 }
 
 export function legendHTML({ carried = false, launches = false } = {}) {

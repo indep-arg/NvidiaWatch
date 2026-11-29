@@ -11,7 +11,7 @@ export function render(main, { drivers, params }) {
         <h1 class="page-title">Bugs</h1>
         <div class="controls controls-single">
             <label class="control control-search">Search by bug ID or words
-                <input type="search" id="bugs-q" value="${esc(q)}" placeholder="e.g. 4063597 or Cyberpunk" autocomplete="off">
+                <input type="search" id="bugs-q" name="q" value="${esc(q)}" placeholder="e.g. 4063597 or Cyberpunk…" autocomplete="off" spellcheck="false">
             </label>
         </div>
         <p class="count" id="bugs-count" aria-live="polite"></p>
@@ -40,14 +40,14 @@ export function render(main, { drivers, params }) {
             const hits = newestFirst.flatMap(d => d.bugs.filter(b => lib.bugMatchesQuery(b, needle)).map(bug => ({ driver: d, bug })));
             const id = needle.replace(/^#/, '');
             const exact = hits.some(h => h.bug.ids.includes(id));
-            count.textContent = `${hits.length} bug${hits.length === 1 ? '' : 's'} matching "${q}"${hits.length > MAX_RESULTS ? `, showing the first ${MAX_RESULTS}` : ''}`;
+            count.textContent = `${hits.length} bug${hits.length === 1 ? '' : 's'} matching “${q}”${hits.length > MAX_RESULTS ? `, showing the first ${MAX_RESULTS}` : ''}`;
             results.innerHTML = (exact ? `<p><a href="${bugHref(id)}" data-nav>History of bug #${esc(id)}</a></p>` : '')
                 + (hits.length
                     ? bugList(hits.slice(0, MAX_RESULTS).map(h => bugItem(h.bug, lib.bugStatus(h.bug, h.driver.version), {
                         sub: [`${versionLink(h.driver.version)} · ${statusHTML(h.bug, h.driver.version)}`, lib.bugStatus(h.bug, h.driver.version) === 'pending' && statusNote(h.bug, h.driver.version)].filter(Boolean).join(' · '),
                         query: needle,
                     })))
-                    : '<p class="empty">Nothing matches.</p>');
+                    : '<p class="empty">Nothing matches. Try fewer words, or a bug ID from the release notes.</p>');
         }
         window.history.replaceState(null, '', `${window.location.pathname}${query({ view: 'bugs', q })}`);
     }

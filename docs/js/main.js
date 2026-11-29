@@ -84,6 +84,7 @@ themeButton.addEventListener('click', () => {
     clearTimeout(themeTimer);
     themeTimer = setTimeout(() => root.classList.remove('theme-switching'), 300);
     root.setAttribute('data-theme', light ? 'light' : 'dark');
+    document.querySelector('meta[name="theme-color"]').content = light ? '#fbfaf7' : '#121315';
     try { window.localStorage.setItem('theme', light ? 'light' : 'dark'); } catch { /* not saved */ }
     syncThemeButton();
 });

@@ -14,10 +14,12 @@
 
     // Matches on the raw text and escapes each piece afterwards, so a query
     // like "amp" never lands inside an entity such as "&amp;".
+    // Each word of the query is marked on its own.
     function highlightText(text, query) {
-        if (!query) return escapeHTML(text);
-        const safeQuery = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const regex = new RegExp(`(${safeQuery})`, 'gi');
+        const words = searchWords(query);
+        if (!words.length) return escapeHTML(text);
+        const safe = words.sort((a, b) => b.length - a.length).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+        const regex = new RegExp(`(${safe.join('|')})`, 'gi');
         return String(text)
             .split(regex)
             .map((part, i) => i % 2 ? `<mark class="highlight">${escapeHTML(part)}</mark>` : escapeHTML(part))
@@ -78,14 +80,23 @@
         return true;
     }
 
-    // `query` is expected lowercased and trimmed. IDs match with or without
-    // the leading "#".
+    // The words of a search, so "cyberpunk crash" finds a description with
+    // both words anywhere in it.
+    function searchWords(query) {
+        return String(query || '').split(/\s+/).filter(Boolean);
+    }
+
+    // `query` is expected lowercased and trimmed. Every word has to match the
+    // description, the status or an ID. IDs match with or without the
+    // leading "#".
     function bugMatchesQuery(bug, query) {
-        if (!query) return true;
-        const idQuery = query.replace(/^#/, '');
-        return (bug.description || '').toLowerCase().includes(query) ||
-            (bug.fixed_in || 'Pending').toLowerCase().includes(query) ||
-            (idQuery !== '' && (bug.ids || []).some(id => id.includes(idQuery)));
+        const description = (bug.description || '').toLowerCase();
+        const status = (bug.fixed_in || 'Pending').toLowerCase();
+        return searchWords(query).every(word => {
+            const idWord = word.replace(/^#/, '');
+            return description.includes(word) || status.includes(word) ||
+                (idWord !== '' && (bug.ids || []).some(id => id.includes(idWord)));
+        });
     }
 
     // Bugs a driver shows under the active status filter and search.
@@ -261,6 +272,17 @@
             .flatMap(driver => driver.bugs.filter(bug => bug.fixed_in === null && !isCopy(bug)).map(bug => ({ driver, bug })));
     }
 
+    // Open bugs of earlier drivers that `driver`'s notes don't repeat.
+    function olderOpenCount(drivers, driver) {
+        const repeated = new Set(driver.still_open || []);
+        return openBugs(drivers).filter(o => o.driver.version !== driver.version && !o.bug.ids.some(id => repeated.has(id))).length;
+    }
+
+    // Drivers newer than `version`, oldest first.
+    function driversAfter(drivers, version) {
+        return byVersion(drivers).filter(d => compareVersions(d.version, version) > 0);
+    }
+
     // Everything the data says about one NVIDIA bug ID: each driver that lists
     // it, the drivers that repeated it as still open, and the drivers in
     // between that carried it until a logged fix.
@@ -403,6 +425,8 @@
         asListed,
         fixedElsewhere,
         openBugs,
+        olderOpenCount,
+        driversAfter,
         bugHistory,
         carriedOverCounts,
         trendSeries,

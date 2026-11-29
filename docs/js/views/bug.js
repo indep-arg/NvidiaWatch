@@ -1,6 +1,6 @@
 // One NVIDIA bug ID across drivers: where it was listed, which drivers
 // carried it and where it was fixed.
-import { esc, driverHref, mark, statusText, statusHTML, versionLink } from '../ui.js';
+import { esc, longDate, driverHref, mark, statusText, statusHTML, versionLink } from '../ui.js';
 
 const lib = window.NvidiaWatch;
 const MAX_TRACK = 9;
@@ -11,7 +11,7 @@ export function render(main, { drivers, params }) {
     if (!mentions.length) {
         main.innerHTML = `<p class="crumb"><a href="?view=bugs" data-nav>Bugs</a></p>
             <h1 class="page-title">No bug #${esc(id)} in the data</h1>
-            <p><a href="?view=bugs" data-nav>Search the bugs</a> by ID or by a word from the description.</p>`;
+            <p>It may be a bug NVIDIA never listed in its release notes, or a typo. <a href="?view=bugs&amp;q=${encodeURIComponent(id)}" data-nav>Search the bugs</a> by ID or by a word from the description.</p>`;
         return 'Bug not found';
     }
 
@@ -66,24 +66,38 @@ export function render(main, { drivers, params }) {
         }
     }
 
+    // A bug still open whose ID the newer drivers' notes no longer mention.
+    let silence = '';
+    if (last.status === 'pending') {
+        const lastSeen = rows[rows.length - 1].driver.version;
+        const newer = lib.driversAfter(drivers, lastSeen);
+        if (newer.length) {
+            const which = newer.length === 1 ? `the next driver, ${versionLink(newer[0].version)}`
+                : newer.length <= 3 ? `the ${newer.length} drivers since (${newer.map(d => versionLink(d.version)).join(', ')})`
+                : `the ${newer.length} drivers since, up to ${versionLink(newer[newer.length - 1].version)}`;
+            silence = `<p class="explain spaced">Last listed in ${versionLink(lastSeen)}. The notes of ${which} don't mention it, so it may have been fixed without NVIDIA saying so.</p>`;
+        }
+    }
+
     const track = rows.length > 1 && rows.length <= MAX_TRACK ? `
         <div class="track" aria-hidden="true"><ol>${rows.map((r, i) => `<li style="--i: ${i}">
             <span class="dot">${mark(r.status)}</span>
             <span class="version">${esc(r.driver.version)}</span>
-            <span class="date">${esc(r.driver.release_date || '')}</span>
+            <span class="date">${longDate(r.driver.release_date)}</span>
             <span>${r.relisted ? 'Listed again' : r.status === 'carried' ? 'Still present' : r.status === 'fixed' ? 'Fixed' : 'Listed'}</span>
         </li>`).join('')}</ol></div>` : '';
 
     main.innerHTML = `
         <p class="crumb"><a href="?view=bugs" data-nav>Bugs</a> / #${esc(id)}</p>
         <h1 class="page-title page-title-wide">${esc(last.bug.description)}</h1>
-        <p class="meta spaced"><span class="mono">#${esc(id)}</span><span class="inline-status">${summary}</span>${span}</p>
+        <p class="meta spaced"><span class="mono" translate="no">#${esc(id)}</span><span class="inline-status">${summary}</span>${span}</p>
+        ${silence}
         ${track}
         <section class="section" aria-labelledby="bug-where">
             <h2 class="section-title" id="bug-where">Where it appears</h2>
             <table class="data-table">
                 <thead><tr><th scope="col">Driver</th><th scope="col" class="hide-narrow">Branch</th><th scope="col" class="hide-narrow">Build</th><th scope="col">Released</th><th scope="col">Status</th></tr></thead>
-                <tbody>${rows.map(r => `<tr><td class="version"><a href="${driverHref(r.driver.version)}" data-nav>${esc(r.driver.version)}</a></td><td class="quiet hide-narrow">${esc(r.driver.branch || '')}</td><td class="hide-narrow"><span class="build">${esc(r.driver.build_branch || '')}</span></td><td class="date">${esc(r.driver.release_date || '')}</td><td>${esc(r.what)}</td></tr>`).join('')}</tbody>
+                <tbody>${rows.map(r => `<tr><td class="version"><a href="${driverHref(r.driver.version)}" data-nav>${esc(r.driver.version)}</a></td><td class="quiet hide-narrow">${esc(r.driver.branch || '')}</td><td class="hide-narrow"><span class="build">${esc(r.driver.build_branch || '')}</span></td><td class="date">${longDate(r.driver.release_date)}</td><td>${esc(r.what)}</td></tr>`).join('')}</tbody>
             </table>
             ${fixVersion && !byVersion.has(fixVersion) ? `<p class="explain spaced">Fixed in ${esc(fixVersion)}, a driver that isn't tracked here.</p>` : ''}
             ${branches.length > 1 || builds.length > 1 ? `<p class="explain spaced">${branches.length > 1 ? `Appears in ${branches.length} driver branches: ${esc(branches.join(', '))}. ` : ''}${builds.length > 1 ? `Built from ${builds.length} build branches: ${builds.map(b => `<span class="build">${esc(b)}</span>`).join(', ')}.` : ''}</p>` : ''}

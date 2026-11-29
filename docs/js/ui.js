@@ -44,7 +44,7 @@ export function query(params) {
 }
 
 const MARKS = {
-    fixed: '<svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="var(--fixed-fill)"/><path d="M4.5 8.3l2.3 2.2 4.7-4.8" stroke="#fff" stroke-width="1.8" fill="none"/></svg>',
+    fixed: '<svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="var(--fixed-fill)"/><path d="M4.5 8.3l2.3 2.2 4.7-4.8" stroke="var(--on-fixed)" stroke-width="1.8" fill="none"/></svg>',
     'fixed-later': '<svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="var(--later-fill)" stroke-width="2"/><path d="M5 8h5.5M8.5 5.5L11 8l-2.5 2.5" stroke="var(--later-fill)" stroke-width="1.8" fill="none"/></svg>',
     pending: '<svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="var(--open-fill)" stroke-width="2.4"/></svg>',
     carried: '<svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="var(--later-fill)" stroke-width="2" stroke-dasharray="3 2.2"/></svg>',
@@ -114,7 +114,7 @@ export function bugList(items) {
 export function pagination(current, total, hrefFor) {
     if (total <= 1) return '';
     const pages = lib.paginationPages(current, total).map(p => {
-        if (p === '...') return '<span aria-hidden="true">...</span>';
+        if (p === '...') return '<span aria-hidden="true">…</span>';
         return p === current
             ? `<span aria-current="page">${p}</span>`
             : `<a href="${hrefFor(p)}" data-nav aria-label="Page ${p}">${p}</a>`;
@@ -130,4 +130,14 @@ export function driverLinks(driver) {
         [driver.reddit_thread, 'Reddit discussion'],
     ].filter(([url]) => url);
     return links.map(([url, text]) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${text}</a>`).join('');
+}
+
+// The note under a driver's known issues about older open bugs its notes
+// don't repeat.
+export function olderOpenNote(count) {
+    if (!count) return '';
+    const text = count === 1
+        ? '1 older known issue still has no fix logged, but this driver\'s notes don\'t mention it.'
+        : `${count} older known issues still have no fix logged, but this driver's notes don't mention them.`;
+    return `<p class="explain spaced">${text} <a href="?view=bugs" data-nav>See all open bugs</a>.</p>`;
 }

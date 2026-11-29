@@ -1,6 +1,6 @@
 // One driver: what it fixed, the known issues NVIDIA listed for it, and the
 // ones it carried over from earlier drivers.
-import { esc, longDate, channels, driverHref, bugItem, bugList, statusNote, driverLinks, versionLink } from '../ui.js';
+import { esc, longDate, channels, driverHref, bugItem, bugList, statusNote, driverLinks, versionLink, olderOpenNote } from '../ui.js';
 
 const lib = window.NvidiaWatch;
 
@@ -8,9 +8,12 @@ export function render(main, { drivers, listed, events, params }) {
     const version = params.get('driver');
     const driver = listed.find(d => d.version === version);
     if (!driver) {
+        // A typo like "621.2" still finds 621.24.
+        const close = version && version.trim().length >= 4 && listed.map(d => d.version).filter(v => v.startsWith(version.trim())).sort(lib.compareVersions)[0];
+        const driversSearch = `?view=drivers&q=${encodeURIComponent((version || '').trim())}`;
         main.innerHTML = `<p class="crumb"><a href="?view=drivers" data-nav>Drivers</a></p>
             <h1 class="page-title">Driver ${esc(version)} isn't tracked</h1>
-            <p>It may be a hotfix or a driver that isn't logged yet. <a href="?view=drivers" data-nav>Browse all drivers</a>.</p>`;
+            <p>It may be a hotfix or a driver that isn't logged yet.${close ? ` Did you mean ${versionLink(close)}?` : ''} <a href="${driversSearch}" data-nav>Search the drivers</a>.</p>`;
         return 'Driver not found';
     }
 
@@ -24,7 +27,7 @@ export function render(main, { drivers, listed, events, params }) {
         <p class="crumb"><a href="?view=drivers" data-nav>Drivers</a> / ${esc(driver.version)}</p>
         <div class="two-col">
             <div>
-                <h1 class="version-big">${esc(driver.version)}</h1>
+                <h1 class="version-big" translate="no">${esc(driver.version)}</h1>
                 <p class="meta"><span>${longDate(driver.release_date)}</span><span>${esc(channels(driver))}</span>${driver.branch ? `<span>${esc(driver.branch)} branch</span>` : ''}${driver.build_branch ? `<span class="build">${esc(driver.build_branch)}</span>` : ''}${launch ? `<span class="flag">Launch driver for ${esc(launch.join(', '))}</span>` : ''}</p>
                 ${links ? `<p class="meta spaced">${links}</p>` : ''}
 
@@ -38,6 +41,7 @@ export function render(main, { drivers, listed, events, params }) {
                     ${known.length
                         ? bugList(known.map(b => bugItem(b, lib.bugStatus(b, driver.version), { sub: statusNote(b, driver.version) })))
                         : '<p class="empty">NVIDIA listed no known issues for this driver.</p>'}
+                    ${next ? '' : olderOpenNote(lib.olderOpenCount(drivers, driver))}
                 </section>
 
                 <section class="section" aria-labelledby="driver-carried">

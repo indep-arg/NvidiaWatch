@@ -1,6 +1,6 @@
 // Latest drivers first: what the newest Game Ready fixed, what it still has,
 // the newest Studio driver and the totals.
-import { esc, longDate, channels, driverHref, bugItem, bugList, mark, statusNote, driverLinks } from '../ui.js';
+import { esc, longDate, channels, driverHref, bugItem, bugList, mark, statusNote, driverLinks, olderOpenNote } from '../ui.js';
 import { renderChart, legendHTML } from '../chart.js';
 
 const lib = window.NvidiaWatch;
@@ -27,18 +27,17 @@ export function render(main, { drivers, listed, events, navigate }) {
     // Every fix a driver shipped, including known issues of earlier drivers.
     const fixes = listed.reduce((n, d) => n + lib.driverBugs(d).fixed.length, 0);
     // Open bugs of earlier drivers that the latest driver's notes don't repeat.
-    const repeated = new Set(latest.still_open || []);
-    const olderOpen = lib.openBugs(drivers).filter(o => o.driver.version !== latest.version && !o.bug.ids.some(id => repeated.has(id))).length;
+    const olderOpen = lib.olderOpenCount(drivers, latest);
     const launch = lib.launchesByDriver(events).get(latest.version);
+    const links = driverLinks(latest);
     const recent = [...listed].sort((a, b) => lib.compareVersions(b.version, a.version)).slice(0, 8);
 
     main.innerHTML = `
         <div class="two-col">
             <div>
-                <h1 class="kicker">Latest Game Ready driver</h1>
-                <p class="version-big"><a href="${driverHref(latest.version)}" data-nav>${esc(latest.version)}</a></p>
+                <h1 class="home-title"><span class="kicker">Newest Game Ready driver tracked</span> <a class="version-big" href="${driverHref(latest.version)}" data-nav translate="no">${esc(latest.version)}</a></h1>
                 <p class="meta"><span>${longDate(latest.release_date)}</span><span>${esc(channels(latest))}</span>${latest.branch ? `<span>${esc(latest.branch)} branch</span>` : ''}${latest.build_branch ? `<span class="build">${esc(latest.build_branch)}</span>` : ''}${launch ? `<span class="flag">Launch driver for ${esc(launch.join(', '))}</span>` : ''}</p>
-                <p class="meta spaced">${driverLinks(latest)}</p>
+                ${links ? `<p class="meta spaced">${links}</p>` : ''}
 
                 <section class="section" aria-labelledby="home-fixed">
                     <h2 class="section-title" id="home-fixed">Fixed in this driver <small>${fixed.length}</small></h2>
@@ -49,7 +48,7 @@ export function render(main, { drivers, listed, events, navigate }) {
                     ${known.length
                         ? bugList(known.map(b => bugItem(b, lib.bugStatus(b, latest.version), { sub: statusNote(b, latest.version) })))
                         : '<p class="empty">NVIDIA listed no known issues for this driver.</p>'}
-                    <p class="explain spaced">${olderOpen === 1 ? '1 older known issue still has no fix logged, but this driver\'s notes don\'t mention it.' : `${olderOpen} older known issues still have no fix logged, but this driver's notes don't mention them.`} <a href="?view=bugs" data-nav>See all open bugs</a>.</p>
+                    ${olderOpenNote(olderOpen)}
                 </section>
             </div>
             <aside aria-label="Overview">
@@ -65,7 +64,7 @@ export function render(main, { drivers, listed, events, navigate }) {
                     </dl>
                     <p class="explain">Each bug counts once, however many drivers list it. Fixes count every bug a driver fixed, including known issues from earlier drivers.</p>
                 </div>
-                ${studio ? `<div class="side-box">
+                ${studio && studio.version !== latest.version ? `<div class="side-box">
                     <h2>Latest Studio driver</h2>
                     <p class="version-mid"><a href="${driverHref(studio.version)}" data-nav>${esc(studio.version)}</a></p>
                     <p class="quiet tight">${longDate(studio.release_date)} · ${esc(channels(studio))}${studio.branch ? ` · ${esc(studio.branch)}` : ''}</p>
@@ -82,7 +81,7 @@ export function render(main, { drivers, listed, events, navigate }) {
                     <tbody>${recent.map(d => {
                         const split = lib.driverBugs(d);
                         const open = split.known.filter(b => b.fixed_in === null).length;
-                        return `<tr data-href="${driverHref(d.version)}"><td class="version"><a href="${driverHref(d.version)}" data-nav>${esc(d.version)}</a></td><td class="date">${esc(d.release_date || '')}</td><td class="quiet hide-narrow">${esc(channels(d))}</td><td class="num">${split.fixed.length}</td><td class="num">${split.known.length}${open ? ` <span class="quiet">(${open} open)</span>` : ''}</td></tr>`;
+                        return `<tr data-href="${driverHref(d.version)}"><td class="version"><a href="${driverHref(d.version)}" data-nav>${esc(d.version)}</a></td><td class="date">${longDate(d.release_date)}</td><td class="quiet hide-narrow">${esc(channels(d))}</td><td class="num">${split.fixed.length}</td><td class="num">${split.known.length}${open ? ` <span class="quiet">(${open} open)</span>` : ''}</td></tr>`;
                     }).join('')}</tbody>
                 </table>
                 <p class="count"><a href="?view=drivers" data-nav>All ${drivers.length} drivers</a></p>

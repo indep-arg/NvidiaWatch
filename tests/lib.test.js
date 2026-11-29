@@ -39,6 +39,7 @@ test('highlightText marks matches without breaking entities', () => {
     assert.equal(lib.highlightText('Tom & Jerry', 'amp'), 'Tom &amp; Jerry');
     assert.equal(lib.highlightText('DLSS 4.0 (beta)', '(beta)'), 'DLSS 4.0 <mark class="highlight">(beta)</mark>');
     assert.equal(lib.highlightText('<b>', ''), '&lt;b&gt;');
+    assert.equal(lib.highlightText('Cyberpunk 2077 may crash', 'cyberpunk crash'), '<mark class="highlight">Cyberpunk</mark> 2077 may <mark class="highlight">crash</mark>');
 });
 
 test('bugMatchesQuery checks description, status and IDs', () => {
@@ -50,6 +51,15 @@ test('bugMatchesQuery checks description, status and IDs', () => {
     assert.ok(lib.bugMatchesQuery(b, '#3829994'));
     assert.ok(!lib.bugMatchesQuery(b, '#'));
     assert.ok(!lib.bugMatchesQuery(b, 'fixed'));
+});
+
+test('bugMatchesQuery needs every word, in any order', () => {
+    const b = bug(null, { description: 'Cyberpunk 2077 may crash with DLSS', ids: ['3829994'] });
+    assert.ok(lib.bugMatchesQuery(b, 'cyberpunk crash'));
+    assert.ok(lib.bugMatchesQuery(b, 'dlss  cyberpunk'));
+    assert.ok(lib.bugMatchesQuery(b, 'cyberpunk #3829994'));
+    assert.ok(lib.bugMatchesQuery(b, 'cyberpunk pending'));
+    assert.ok(!lib.bugMatchesQuery(b, 'cyberpunk flicker'));
 });
 
 const drivers = [
@@ -380,4 +390,19 @@ test('real data: 617.14 repeats the two open issues NVIDIA posted', () => {
     assert.equal(series.reduce((n, s) => n + s.known, 0), knownTotal(data));
     assert.equal(series.reduce((n, s) => n + s.fixed, 0), fixTotal(data));
     assert.equal(lib.openBugs(lib.asListed(data)).length, data.flatMap(d => d.bugs).filter(b => b.fixed_in === null).length);
+});
+
+test('olderOpenCount leaves out the bugs a driver repeats', () => {
+    const data = [
+        { version: '600.01', bugs: [bug(null, { ids: ['1'] }), bug(null, { ids: ['2'] }), bug('Fixed (600.02)', { ids: ['3'] })] },
+        { version: '600.02', still_open: ['1'], bugs: [bug(null, { ids: ['4'] })] },
+    ];
+    assert.equal(lib.olderOpenCount(data, data[1]), 1);
+    assert.equal(lib.olderOpenCount(data, data[0]), 1);
+});
+
+test('driversAfter lists newer drivers, oldest first', () => {
+    const data = [{ version: '581.94', bugs: [] }, { version: '581.80', bugs: [] }, { version: '590.10', bugs: [] }];
+    assert.deepEqual(lib.driversAfter(data, '581.80').map(d => d.version), ['581.94', '590.10']);
+    assert.deepEqual(lib.driversAfter(data, '590.10'), []);
 });
