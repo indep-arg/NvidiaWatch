@@ -23,6 +23,16 @@ export function render(main, { drivers, params }) {
     // The newest driver whose notes still list a bug as open.
     const lastListed = bug => newestFirst.find(d => (d.still_open || []).some(id => bug.ids.includes(id)));
 
+    // "Fixed in 580.88", "Known issue in 576.80, fixed in 576.88" or
+    // "Known issue in 610.47, still open".
+    const whereListed = (bug, version) => {
+        const status = lib.bugStatus(bug, version);
+        if (status === 'fixed') return `Fixed in ${versionLink(version)}`;
+        const known = `Known issue in ${versionLink(version)}, ${statusHTML(bug, version).replace(/^[A-Z]/, c => c.toLowerCase())}`;
+        const note = status === 'pending' && statusNote(bug, version);
+        return note ? `${known}. ${note}` : known;
+    };
+
     function update() {
         const needle = q.toLowerCase();
         if (!needle) {
@@ -34,7 +44,7 @@ export function render(main, { drivers, params }) {
                         `First listed in ${versionLink(o.driver.version)} (${longDate(o.driver.release_date)})`,
                         lastListed(o.bug) && `last listed in ${versionLink(lastListed(o.bug).version)}`,
                         statusNote(o.bug, o.driver.version),
-                    ].filter(Boolean).join(' · '),
+                    ].filter(Boolean).join(', '),
                 })))}`;
         } else {
             const hits = newestFirst.flatMap(d => d.bugs.filter(b => lib.bugMatchesQuery(b, needle)).map(bug => ({ driver: d, bug })));
@@ -44,7 +54,7 @@ export function render(main, { drivers, params }) {
             results.innerHTML = (exact ? `<p><a href="${bugHref(id)}" data-nav>History of bug #${esc(id)}</a></p>` : '')
                 + (hits.length
                     ? bugList(hits.slice(0, MAX_RESULTS).map(h => bugItem(h.bug, lib.bugStatus(h.bug, h.driver.version), {
-                        sub: [`${versionLink(h.driver.version)} · ${statusHTML(h.bug, h.driver.version)}`, lib.bugStatus(h.bug, h.driver.version) === 'pending' && statusNote(h.bug, h.driver.version)].filter(Boolean).join(' · '),
+                        sub: whereListed(h.bug, h.driver.version),
                         query: needle,
                     })))
                     : '<p class="empty">Nothing matches. Try fewer words, or a bug ID from the release notes.</p>');

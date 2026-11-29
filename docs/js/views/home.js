@@ -53,21 +53,14 @@ export function render(main, { drivers, listed, events, navigate }) {
             </div>
             <aside aria-label="Overview">
                 <div class="side-box">
-                    <h2>In numbers</h2>
-                    <dl class="figures">
-                        <dt>${stats.drivers}</dt><dd>drivers tracked</dd>
-                        <dt>${stats.bugs}</dt><dd>bugs logged</dd>
-                        <dt>${stats.known}</dt><dd>of them listed as known issues</dd>
-                        <dt>${stats.fixedLaterRate}%</dt><dd>of those fixed later</dd>
-                        <dt>${stats.pending}</dt><dd>still open</dd>
-                        <dt>${fixes}</dt><dd>fixes across all drivers</dd>
-                    </dl>
-                    <p class="explain">Each bug counts once, however many drivers list it. Fixes count every bug a driver fixed, including known issues from earlier drivers.</p>
+                    <h2>All drivers so far</h2>
+                    <p class="summary">${stats.drivers} drivers and ${stats.bugs} bugs logged. NVIDIA listed ${stats.known} of those bugs as known issues: ${stats.fixedLaterRate}% were fixed later and ${stats.pending} are still open.</p>
+                    <p class="explain">Each bug counts once, however many drivers list it. Counting every fix each driver shipped, including known issues from earlier drivers, there are ${fixes} fixes.</p>
                 </div>
                 ${studio && studio.version !== latest.version ? `<div class="side-box">
                     <h2>Latest Studio driver</h2>
                     <p class="version-mid"><a href="${driverHref(studio.version)}" data-nav>${esc(studio.version)}</a></p>
-                    <p class="quiet tight">${longDate(studio.release_date)} · ${esc(channels(studio))}${studio.branch ? ` · ${esc(studio.branch)}` : ''}</p>
+                    <p class="meta tight"><span>${longDate(studio.release_date)}</span><span>${esc(channels(studio))}</span>${studio.branch ? `<span>${esc(studio.branch)} branch</span>` : ''}</p>
                     ${countsHTML(studio)}
                 </div>` : ''}
             </aside>

@@ -22,7 +22,6 @@ THEMES = {
         "border": "#3a3d42",
         "text_primary": "#ecebe7",
         "text_secondary": "#a2a3a7",
-        "accent": "#8fb4ff",
         "fixed": "#2fb58f",
         "fixed_later": "#e69f00",
         "pending": "#e8703a",
@@ -48,6 +47,25 @@ def version_key(v):
 def ceil_to(value, step):
     """Round up to the next multiple of `step`, never below `step`."""
     return max(step, math.ceil(value / step) * step)
+
+
+# Rough width of 13px sans text. Each legend square sits right before its
+# own label, so a wrong guess only moves the whole row a little.
+CHAR_W = 6.6
+
+
+def legend_row(right, y, heading, items, t, font):
+    """A legend line ending near `right`: heading, then a square and a label
+    per item."""
+    width = len(heading) * CHAR_W + sum(14 + len(label) * CHAR_W + 14 for _, label in items)
+    x = right - width
+    parts = [f'<text x="{x:.1f}" y="{y}" {font} font-size="13" font-weight="500" fill="{t["text_primary"]}">{esc(heading)}</text>']
+    x += len(heading) * CHAR_W + 14
+    for key, label in items:
+        parts.append(f'<rect x="{x:.1f}" y="{y - 10}" width="10" height="10" fill="{t[key]}"/>')
+        parts.append(f'<text x="{x + 14:.1f}" y="{y}" {font} font-size="13" fill="{t["text_secondary"]}">{esc(label)}</text>')
+        x += 14 + len(label) * CHAR_W + 14
+    return parts
 
 
 def bug_status(bug, version):
@@ -142,19 +160,20 @@ def build_svg(series, theme_name):
     plot_w = plot_x1 - plot_x0
     plot_h = plot_y1 - plot_y0
     mono = f'font-family="{FONT_MONO}"'
+    sans = f'font-family="{FONT_DISPLAY}"'
 
     header = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" '
         f'width="{WIDTH}" height="{HEIGHT}" role="img" '
         f'aria-label="Bugs by driver: known issues above the line, bugs fixed in that driver below it">',
-        f'<rect x="0" y="0" width="{WIDTH}" height="{HEIGHT}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        f'<rect x="0" y="0" width="{WIDTH}" height="{HEIGHT}" rx="6" fill="{t["bg"]}" stroke="{t["border"]}"/>',
         f'<text x="{PAD_LEFT}" y="34" font-family="{FONT_DISPLAY}" font-weight="600" '
         f'font-size="20" fill="{t["text_primary"]}">Bugs by driver</text>',
     ]
 
     if n == 0:
         return "\n".join(header + [
-            f'<text x="{WIDTH / 2:.1f}" y="{HEIGHT / 2:.1f}" text-anchor="middle" {mono} '
+            f'<text x="{WIDTH / 2:.1f}" y="{HEIGHT / 2:.1f}" text-anchor="middle" {sans} '
             f'font-size="14" fill="{t["text_secondary"]}">No driver data yet</text>',
             "</svg>",
         ])
@@ -175,24 +194,17 @@ def build_svg(series, theme_name):
     peak = max(series, key=lambda item: item["known"])
     # The busiest driver goes in the subtitle, not over the bars.
     parts.append(
-        f'<text x="{PAD_LEFT}" y="56" {mono} font-size="12" fill="{t["text_secondary"]}">'
-        f'{n} driver versions &#183; {esc(first_v)} &#8594; {esc(last_v)} &#183; '
-        f'<tspan fill="{t["accent"]}">{esc(peak["version"])} had the most known issues ({peak["known"]})</tspan></text>'
+        f'<text x="{PAD_LEFT}" y="56" {sans} font-size="13" fill="{t["text_secondary"]}">'
+        f'{n} drivers, from {esc(first_v)} to {esc(last_v)}. '
+        f'{esc(peak["version"])} had the most known issues ({peak["known"]}).</text>'
     )
-    parts.append(
-        f'<text x="{plot_x1}" y="34" text-anchor="end" {mono} font-size="12" fill="{t["text_secondary"]}">'
-        f'Known issues: <tspan fill="{t["fixed_later"]}">&#9679;</tspan> Fixed later &#160;'
-        f'<tspan fill="{t["pending"]}">&#9679;</tspan> Still open</text>'
-    )
-    parts.append(
-        f'<text x="{plot_x1}" y="56" text-anchor="end" {mono} font-size="12" fill="{t["text_secondary"]}">'
-        f'Below the line: <tspan fill="{t["fixed"]}">&#9679;</tspan> Fixed in this driver</text>'
-    )
+    parts.extend(legend_row(plot_x1, 34, "Above the line:", [("fixed_later", "fixed later"), ("pending", "still open")], t, sans))
+    parts.extend(legend_row(plot_x1, 56, "Below the line:", [("fixed", "fixed in that driver")], t, sans))
 
     # Top and bottom gridlines, labeled with what they count.
     for gy, label in ((plot_y0, f"{up_max} known"), (plot_y1, f"{down_max} fixed")):
         parts.append(f'<line x1="{plot_x0}" y1="{gy:.1f}" x2="{plot_x1}" y2="{gy:.1f}" stroke="{t["grid"]}" stroke-width="1"/>')
-        parts.append(f'<text x="{plot_x0}" y="{gy - 5:.1f}" {mono} font-size="10" fill="{t["text_secondary"]}">{label}</text>')
+        parts.append(f'<text x="{plot_x0}" y="{gy - 5:.1f}" {sans} font-size="11" fill="{t["text_secondary"]}">{label}</text>')
 
     for i, item in enumerate(series):
         x = bar_x(i)
@@ -229,8 +241,8 @@ def build_svg(series, theme_name):
                      f'fill="{t["text_secondary"]}">{esc(series[i]["version"])}</text>')
 
     parts.append(
-        f'<text x="{WIDTH / 2:.1f}" y="{HEIGHT - 18}" text-anchor="middle" {mono} '
-        f'font-size="11" fill="{t["text_secondary"]}">Live &amp; interactive: {esc(SITE_URL)}</text>'
+        f'<text x="{WIDTH / 2:.1f}" y="{HEIGHT - 18}" text-anchor="middle" {sans} '
+        f'font-size="12" fill="{t["text_secondary"]}">Every driver, with the numbers for each bar: {esc(SITE_URL)}</text>'
     )
 
     parts.append("</svg>")

@@ -80,7 +80,7 @@ export function render(main, { drivers, params }) {
     }
 
     const track = rows.length > 1 && rows.length <= MAX_TRACK ? `
-        <div class="track" aria-hidden="true"><ol>${rows.map((r, i) => `<li style="--i: ${i}">
+        <div class="track" aria-hidden="true"><ol>${rows.map(r => `<li>
             <span class="dot">${mark(r.status)}</span>
             <span class="version">${esc(r.driver.version)}</span>
             <span class="date">${longDate(r.driver.release_date)}</span>

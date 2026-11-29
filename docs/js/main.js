@@ -25,11 +25,8 @@ function routeFor(params) {
     return 'home';
 }
 
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-// moveFocus: a new page, so focus and scroll go to the top. animate: fade the
-// view in; off when only a filter changed.
-function render({ moveFocus = false, animate = true } = {}) {
+// moveFocus: a new page, so focus and scroll go to the top.
+function render({ moveFocus = false } = {}) {
     const params = new URLSearchParams(window.location.search);
     const name = routeFor(params);
     const title = VIEWS[name].render(main, { ...state, params, navigate });
@@ -43,15 +40,12 @@ function render({ moveFocus = false, animate = true } = {}) {
         window.scrollTo(0, 0);
     }
     document.documentElement.classList.add('ready');
-    if (animate && !reducedMotion.matches && main.animate) {
-        main.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
-    }
 }
 
 function navigate(href, { replace = false } = {}) {
     const url = new URL(href, window.location.href);
     window.history[replace ? 'replaceState' : 'pushState'](null, '', url.pathname + url.search + url.hash);
-    render({ moveFocus: !replace, animate: !replace });
+    render({ moveFocus: !replace });
 }
 
 document.addEventListener('click', e => {

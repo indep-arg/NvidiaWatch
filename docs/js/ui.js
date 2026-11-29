@@ -78,11 +78,13 @@ export function statusHTML(bug, version) {
 // The line under a bug (HTML), only when the mark alone doesn't say it:
 // where a known issue was fixed, which driver listed a fix first, or another
 // entry with the same ID that was fixed.
+const lowerFirst = html => html.replace(/^[A-Z]/, c => c.toLowerCase());
+
 export function statusNote(bug, version) {
     const status = lib.bugStatus(bug, version);
     if (bug.since) {
         const since = `Listed since ${versionLink(bug.since)}`;
-        return status === 'fixed-later' ? `${since} · ${statusHTML(bug, version)}` : since;
+        return status === 'fixed-later' ? `${since}, ${lowerFirst(statusHTML(bug, version))}` : since;
     }
     if (status === 'fixed-later') return statusHTML(bug, version);
     if (status === 'fixed' && bug.listedIn) return `Listed as a known issue in ${versionLink(bug.listedIn)}`;

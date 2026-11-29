@@ -48,24 +48,16 @@ export function render(main, { drivers, listed, events, params }) {
                     <h2 class="section-title" id="driver-carried">Carried over from earlier drivers <small>${carried.length}</small></h2>
                     <p class="explain">Listed in an earlier driver and fixed after this one, so this driver had them too. <a href="?view=about" data-nav>How this works</a>.</p>
                     ${carried.length
-                        ? bugList(carried.map(c => bugItem(c.bug, 'carried', { sub: `First listed in ${versionLink(c.from)} · fixed in ${versionLink(c.to)}` })))
+                        ? bugList(carried.map(c => bugItem(c.bug, 'carried', { sub: `First listed in ${versionLink(c.from)}, fixed in ${versionLink(c.to)}` })))
                         : '<p class="empty">None.</p>'}
                 </section>
             </div>
             <aside aria-label="Summary">
-                <div class="side-box">
-                    <h2>This driver</h2>
-                    <dl class="figures">
-                        <dt>${fixed.length}</dt><dd>fixed here</dd>
-                        <dt>${known.length}</dt><dd>known issue${known.length === 1 ? '' : 's'}</dd>
-                        <dt>${carried.length}</dt><dd>carried over from earlier drivers</dd>
-                    </dl>
-                </div>
                 <nav class="side-box" aria-label="Nearby drivers">
                     <h2>Nearby</h2>
-                    <p class="meta mono">
-                        ${previous ? `<a href="${driverHref(previous.version)}" data-nav>Previous: ${esc(previous.version)}</a>` : '<span>Oldest tracked</span>'}
-                        ${next ? `<a href="${driverHref(next.version)}" data-nav>Next: ${esc(next.version)}</a>` : '<span>Newest</span>'}
+                    <p class="meta">
+                        ${previous ? `<span>Previous: <a class="mono" href="${driverHref(previous.version)}" data-nav>${esc(previous.version)}</a></span>` : '<span>Oldest tracked</span>'}
+                        ${next ? `<span>Next: <a class="mono" href="${driverHref(next.version)}" data-nav>${esc(next.version)}</a></span>` : '<span>Newest tracked</span>'}
                     </p>
                 </nav>
             </aside>

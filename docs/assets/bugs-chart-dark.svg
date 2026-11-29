@@ -1,13 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Bugs by driver: known issues above the line, bugs fixed in that driver below it">
-<rect x="0" y="0" width="1200" height="400" rx="14" fill="#18191c" stroke="#3a3d42"/>
+<rect x="0" y="0" width="1200" height="400" rx="6" fill="#18191c" stroke="#3a3d42"/>
 <text x="44" y="34" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-weight="600" font-size="20" fill="#ecebe7">Bugs by driver</text>
-<text x="44" y="56" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">95 driver versions &#183; 526.47 &#8594; 621.40 &#183; <tspan fill="#8fb4ff">576.40 had the most known issues (19)</tspan></text>
-<text x="1176" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">Known issues: <tspan fill="#e69f00">&#9679;</tspan> Fixed later &#160;<tspan fill="#e8703a">&#9679;</tspan> Still open</text>
-<text x="1176" y="56" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#a2a3a7">Below the line: <tspan fill="#2fb58f">&#9679;</tspan> Fixed in this driver</text>
+<text x="44" y="56" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" fill="#a2a3a7">95 drivers, from 526.47 to 621.40. 576.40 had the most known issues (19).</text>
+<text x="882.4" y="34" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#ecebe7">Above the line:</text>
+<rect x="995.4" y="24" width="10" height="10" fill="#e69f00"/>
+<text x="1009.4" y="34" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" fill="#a2a3a7">fixed later</text>
+<rect x="1096.0" y="24" width="10" height="10" fill="#e8703a"/>
+<text x="1110.0" y="34" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" fill="#a2a3a7">still open</text>
+<text x="917.0" y="56" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#ecebe7">Below the line:</text>
+<rect x="1030.0" y="46" width="10" height="10" fill="#2fb58f"/>
+<text x="1044.0" y="56" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" fill="#a2a3a7">fixed in that driver</text>
 <line x1="44" y1="76.0" x2="1176" y2="76.0" stroke="#2a2c30" stroke-width="1"/>
-<text x="44" y="71.0" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#a2a3a7">20 known</text>
+<text x="44" y="71.0" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11" fill="#a2a3a7">20 known</text>
 <line x1="44" y1="338.0" x2="1176" y2="338.0" stroke="#2a2c30" stroke-width="1"/>
-<text x="44" y="333.0" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#a2a3a7">40 fixed</text>
+<text x="44" y="333.0" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11" fill="#a2a3a7">40 fixed</text>
 <g><title>526.47: 16 known issues (13 fixed later, 3 still open), 6 bugs fixed in this driver</title>
 <rect x="44.00" y="106.6" width="8.95" height="55.8" fill="#e69f00"/>
 <rect x="44.00" y="93.5" width="8.95" height="11.1" fill="#e8703a"/>
@@ -443,5 +449,5 @@
 <text x="717.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">572.83</text>
 <text x="944.5" y="356" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">591.86</text>
 <text x="1176.0" y="356" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">621.40</text>
-<text x="600.0" y="382" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a2a3a7">Live &amp; interactive: https://indep-arg.github.io/NvidiaWatch/?view=trends</text>
+<text x="600.0" y="382" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" fill="#a2a3a7">Every driver, with the numbers for each bar: https://indep-arg.github.io/NvidiaWatch/?view=trends</text>
 </svg>
