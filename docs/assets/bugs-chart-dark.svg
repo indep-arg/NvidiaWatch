@@ -442,7 +442,8 @@
 <g><title>621.40: 0 known issues (0 fixed later, 0 still open), 3 bugs fixed in this driver</title>
 <rect x="1155.35" y="164.3" width="8.82" height="12.1" fill="#2fb58f"/>
 </g>
-<g><title>621.47: 0 known issues (0 fixed later, 0 still open), 7 bugs fixed in this driver</title>
+<g><title>621.47: 1 known issues (0 fixed later, 1 still open), 7 bugs fixed in this driver</title>
+<rect x="1167.18" y="159.0" width="8.82" height="3.4" fill="#e8703a"/>
 <rect x="1167.18" y="164.3" width="8.82" height="29.6" fill="#2fb58f"/>
 </g>
 <line x1="44" y1="163.3" x2="1176" y2="163.3" stroke="#3a3d42" stroke-width="1"/>
