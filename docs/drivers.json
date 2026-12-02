@@ -3718,5 +3718,52 @@
                 "fixed_in": "Fixed (621.40)"
             }
         ]
+    },
+    {
+        "version": "621.47",
+        "channels": ["game-ready", "studio"],
+        "branch": "R620",
+        "build_branch": "r621_44-3",
+        "release_date": "2026-12-01",
+        "release_notes": "https://us.download.nvidia.com/Windows/621.47/621.47-geforce-win11-x64-release-notes.pdf",
+        "feedback_thread": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/",
+        "reddit_thread": "https://www.reddit.com/r/nvidia/comments/1ya4riv/game_ready_studio_driver_62147_faqdiscussion/",
+        "bugs": [
+            {
+                "description": "Nioh 3: Colors may appear incorrect during gameplay after updating to Release 620 drivers",
+                "ids": ["7100570"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "On certain notebooks, the display panel may fail to wake from sleep when in NVIDIA GPU only display mode",
+                "ids": ["6913523"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "Canon Log (C-Log) video playback may appear corrupted when rotated",
+                "ids": ["7092249"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "Unable to select 5K @120Hz on Apple Studio Display XDR after updating to Release 620 drivers",
+                "ids": ["7055959"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "OctaneRender: OptiX error on first raytracing call with 621.14",
+                "ids": ["7091066"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "Performance regression observed Arnold Standalone benchmarks",
+                "ids": ["7046346"],
+                "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "Performance regression observed in V-Ray 7",
+                "ids": ["7016015"],
+                "fixed_in": "Fixed (621.47)"
+            }
+        ]
     }
 ]
