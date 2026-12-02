@@ -3763,6 +3763,11 @@
                 "description": "Performance regression observed in V-Ray 7",
                 "ids": ["7016015"],
                 "fixed_in": "Fixed (621.47)"
+            },
+            {
+                "description": "[S.T.A.L.K.E.R 2 Heart of Chornobyl] Game may fail to launch when a virtual display adapter is installed",
+                "ids": ["7046247"],
+                "fixed_in": null
             }
         ]
     }
